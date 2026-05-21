@@ -1,0 +1,15 @@
+body{
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  margin:0;
+  padding:4rem 1rem;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  min-height:100vh;
+  background:linear-gradient(180deg,#f8fafc,#eef2ff);
+  color:#0f172a;
+}
+main{max-width:42rem;text-align:center}
+h1{font-size:2.25rem;margin:0 0 .5rem}
+p{margin:.5rem 0}
+footer{position:fixed;right:0;bottom:0;padding:8px 12px;font-size:.85rem;color:#475569}
